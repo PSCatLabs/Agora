@@ -54,6 +54,8 @@ The local catalog maps a publication to its validated versions and seed hints. A
 
 ## Source trail
 
+[PSCat PR #1812](https://github.com/PSCatLabs/pscat/pull/1812) and [PR #1818](https://github.com/PSCatLabs/pscat/pull/1818) establish the original scope of the live surface experiments. The [design history](BACKGROUND.md) connects the sketches and films to the later display server and distributed resource proposals.
+
 - [Twiddle Scene architecture](https://github.com/jeromebanks/twiddle/blob/main/docs/SCENE-ARCHITECTURE.md) and [Twiddle](https://github.com/jeromebanks/twiddle) describe the current local reader, builder and environment override.
 - [Speakeasy brief](https://github.com/jeromebanks/speakeasy/blob/main/INIT.md) and [README](https://github.com/jeromebanks/speakeasy) describe the scope and initial networking trial.
 - October 2026 working note, speakeasy-p2p-content-messaging-architecture.docx, sections 1–3 and 12–13. Its connectivity assumptions need a fresh test.

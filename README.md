@@ -2,6 +2,8 @@
 
 **Review first** — See [CLAUDE.md](CLAUDE.md) for the independent architecture review. The [offline handbook](Agora-Handbook.html) captures the original proposal.
 
+**Origins** — [PSCat PR #1812](https://github.com/PSCatLabs/pscat/pull/1812) and [PR #1818](https://github.com/PSCatLabs/pscat/pull/1818) document the first working sketches and explainer films. [Background and viewing guide](BACKGROUND.md) traces the changes through Opus’s review and Agora.
+
 Start with [Tonight](Tonight.html), a standalone browser simulation using fictional data. Read the [system design](DESIGN.md), [roadmap and budgets](ROADMAP.md), [provider protocol](PROTOCOL.md) and [demo runbook](DEMO.md). The two PSCat diagrams are included with editable commons.ps. Use estimates.csv for planning.
 
 Each project folder contains DESIGN.md and INIT.md. Supply the relevant brief to Codex or Claude Code in the target checkout with the release letter. Keep the pack beside existing repos and preserve their own instructions. For example, “Implement release B from the attached speakeasy/INIT.md, following the current repository brief. Return the three-peer evidence.”

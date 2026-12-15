@@ -2,6 +2,10 @@
 
 Proposed project · H complexity · 13–26 days / 510–1220k
 
+## Earlier work
+
+[PSCat PR #1812](https://github.com/PSCatLabs/pscat/pull/1812) and [PR #1818](https://github.com/PSCatLabs/pscat/pull/1818) show object animation and event handling within a surface. Use the [sketches and films](../BACKGROUND.md) as a baseline. Verify cross-client isolation, focus and reconnection separately.
+
 ## Ownership
 
 Own display resources, surface handles, event routing, focus, placement and semantic inspection. The host owns physical input. A replaceable policy proposes geometry subject to host constraints.
