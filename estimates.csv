@@ -1,0 +1,40 @@
+release,component,complexity,days_low,days_high,tokens_k_low,tokens_k_high,scope
+A,agora,M,1.0,2.0,35.0,75.0,"Build a revision lock, synthetic fixture generator entry point and clean reset command."
+A,pscat,H,0.5,1.0,15.0,40.0,"Establish a trusted, escaped text template and image fixture with current APIs."
+A,stage,H,1.0,2.0,40.0,90.0,Display the board and change the venue filter using the simplest existing host.
+A,twiddle,M,1.0,2.0,30.0,75.0,Create fictional edition fixtures and a deterministic offline query test against the current reader.
+B,speakeasy,H,5.0,10.0,190.0,460.0,"Complete the transport spike and standalone signed exchange with a third seed, resume and version tests."
+B,twiddle,M,1.0,2.0,40.0,95.0,"Implement the subscribed profile, separate sync action, validation and atomic activation."
+C,commons,H,4.0,7.0,150.0,320.0,"Ship local provider registration, a fake publication, a fake display, CLI calls and conformance vectors."
+C,psanim,H,3.0,5.0,100.0,220.0,"Replay a selection, timeout and update at known ticks. Add a data-only event payload path if missing. Persist app-defined state plus logical time and the consumed event offset."
+C,pscat,H,3.0,6.0,100.0,260.0,"Add needed stateful host hooks, bounded updates and reusable canvas and hit-test primitives after the gap analysis."
+C,stage,H,4.0,8.0,160.0,390.0,"Implement two isolated live surfaces, lifecycle operations, local focus and semantic inspection."
+D,agora,M,1.0,2.0,40.0,90.0,Package the two-device demo with trace collection and explicit permission setup.
+D,commons,H,5.0,9.0,200.0,450.0,"Add paired peers, authenticated resource discovery, scoped grants, lease fencing and reconnect tests."
+D,commons-mcp,M,2.0,4.0,70.0,175.0,Expose authorized discovery and presentation to one agent and verify cross-principal isolation.
+D,muse,H,1.0,3.0,40.0,110.0,"Launch the board in a paired Linux kiosk with local cache, reboot and reconnect."
+D,psanim-mcp,L,0.5,1.0,15.0,45.0,Run a recorded input sequence through the clip service. Add an optional fixture for supported payloads only after psanim stabilizes.
+D,pscat-mcp,L,0.5,1.0,15.0,45.0,Run existing tests and a fixture preview. Only change adapter code for demonstrated engine compatibility gaps.
+D,speakeasy,H,2.0,4.0,75.0,170.0,"Add the optional publication adapter, catalog and head events using Commons without adding a required daemon."
+D,stage,H,2.0,4.0,70.0,170.0,"Register a display provider, enforce grants and support an independent application lifetime."
+E,dispatch,H,3.0,6.0,110.0,275.0,Implement a two-worker constrained scheduler with deterministic placement and reservations.
+E,kiln,H,4.0,8.0,160.0,360.0,"Run the bounded aggregation module with explicit inputs, cancellation and reproducible outputs."
+E,vault,M,3.0,6.0,110.0,270.0,Implement local and S3-compatible adapters for the agreed operation subset and check streamed digest integrity.
+F,commons-mcp,M,1.0,3.0,45.0,120.0,"Add typed job, usage and message tools with cancellation and bounded, redacted output."
+F,commons-post,M,4.0,8.0,150.0,360.0,"Build two mailboxes plus a Mac mini relay profile. Persist an outbox, deduplicate by sender and message ID and expire pending envelopes. Add a read-only Scene link resolver."
+F,oracle,H,4.0,8.0,160.0,365.0,"Implement fake, local and opt-in cloud adapters with locality filters, streaming and budget reservations."
+F,twiddle,M,3.0,6.0,120.0,300.0,"Add the source-adapter and approval contract plus one authorized, recorded input connector. Keep source credentials producer-only."
+G,agora-registry,H,4.0,8.0,145.0,360.0,Begin with a local index and digest-pinned artifacts in an existing store. Verify trust and show permission changes before installation. Keep install separate from execution.
+G,agora-sdk,M,3.0,6.0,110.0,260.0,Keep initial bindings in Commons. Extract only when a second consumer needs independent release cadence. Provide a fake provider harness and versioned examples.
+G,atelier,H,6.0,12.0,250.0,580.0,"Implement a persisted application revision, a second live view and transactional edit and rollback."
+G,muse,H,5.0,10.0,170.0,410.0,"Package a recoverable device image, test updates and local controls, and benchmark a dedicated display backend."
+G,stage,H,6.0,12.0,240.0,570.0,"Add replaceable PostScript window policy, multi-view placement, checkpoint transfer and a second host backend."
+H,agora,M,3.0,5.0,100.0,240.0,"Pin compatible builds, run the full rehearsal and publish a local upgrade and rollback report."
+H,atelier,H,3.0,6.0,120.0,270.0,"Exercise schema migrations, permission diffs, concurrent edits and crash recovery."
+H,commons,H,5.0,10.0,210.0,500.0,"Exercise opt-in LAN discovery, Internet rendezvous, relay fallback, identity rotation and partition recovery."
+H,dispatch,H,3.0,6.0,110.0,260.0,"Add pool aggregation, quotas, durable reconciliation, fairness metrics and failure injection."
+H,kiln,H,2.0,5.0,85.0,215.0,"Harden execution isolation, audit host access and test failure containment under resource pressure."
+H,oracle,H,2.0,4.0,80.0,190.0,"Validate provider failover, reconciliation and audit under cancellation and partial billing information."
+H,pscat-cloud,L,1.0,2.0,30.0,80.0,Prepare a local deployment plan and staging smoke-test script for preview compatibility. Document the previous known-good image.
+H,speakeasy,H,4.0,8.0,160.0,370.0,"Exercise private invitations, key rotation, seed authorization, missed updates and a relay-assisted network trial."
+H,vault,M,2.0,4.0,75.0,180.0,"Add retention, version-aware cleanup, interrupted transfer recovery and backend failure tests."

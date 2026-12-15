@@ -1,0 +1,38 @@
+%!PS
+%%BoundingBox: 0 0 900 490
+/navy {.065 .15 .24 setrgbcolor} def /teal {0 .38 .38 setrgbcolor} def /rust {.68 .28 .12 setrgbcolor} def
+/pale {.88 .94 .95 setrgbcolor} def /white {1 setgray} def
+/b {/Helvetica-Bold findfont exch scalefont setfont} def /r {/Helvetica findfont exch scalefont setfont} def
+/c {moveto dup stringwidth pop -2 div 0 rmoveto show} def
+/box {/sub exch def /ttl exch def /w exch def gsave translate 0 0 w 72 rectfill white 18 b ttl w 2 div 42 c 14 r sub w 2 div 18 c grestore} def
+/arrow {gsave /dy exch def /dx exch def translate dy dx atan rotate 2 setlinewidth newpath 0 0 moveto dx dup mul dy dup mul add sqrt 0 lineto currentpoint stroke translate newpath 0 0 moveto -10 5 lineto -10 -5 lineto fill grestore} def
+/page { .97 .975 .97 setrgbcolor 0 0 900 490 rectfill teal 14 b 34 454 moveto show navy 28 b 34 414 moveto show } def
+(One application can use several independent peers) (01    /    COMMONS     +     RESOURCE ACCESS) page
+navy 34 292 220 (Agent) (MCP via local gateway) box
+teal 340 292 220 (Mac mini) (Commons peer) box
+navy 646 292 220 (Muse display) (Stage presents widget) box
+teal 254 328 86 0 arrow 560 328 86 0 arrow
+14 b (direct) 603 342 c
+rust 340 152 220 (Dispatch) (Select eligible worker) box
+450 292 0 -68 arrow (pooled) 492 253 c
+navy 34 152 220 (Worker A) (Busy) box
+teal 646 152 220 (Worker B) (WASM job) box
+rust 560 188 86 0 arrow
+gsave [4 5] 0 setdash 1.5 setlinewidth 340 188 moveto 254 188 lineto stroke grestore
+pale 34 32 832 68 rectfill navy 16 b (Object store) 144 60 c 15 r (Worker B writes results. Muse reads the authorized result directly.) 536 60 c
+teal 756 152 0 -52 arrow
+showpage
+(The local window manager keeps control of the screen) (02    /    STAGE     +     DISPLAY PEER) page
+navy 34 294 240 (Commons peer) (Identity, grants, routing) box
+teal 330 294 240 (Stage provider) (Present, update, inspect) box
+navy 626 294 240 (Live surface) (PSCat + psanim) box
+teal 274 330 56 0 arrow 570 330 56 0 arrow
+rust 330 167 240 (Local policy) (Placement, focus, input) box
+450 294 0 -55 arrow
+navy 34 36 240 (Desktop host) (macOS or Linux windows) box
+navy 330 36 240 (Browser host) (One page on a TV) box
+navy 626 36 240 (Appliance host) (Dedicated compositor) box
+rust 450 167 0 -59 arrow 1.8 setlinewidth 154 136 moveto 746 136 lineto stroke 154 136 0 -28 arrow 746 136 0 -28 arrow
+navy 15 r (The host selects one backend.) 172 197 c
+(Events return to subscribers.) 734 197 c
+showpage
