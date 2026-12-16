@@ -1,5 +1,7 @@
 # Agora · Design and implementation kit
 
+**[Agora field guide](docs/index.html)** · Serve the `docs/` directory as static HTML, or open `docs/index.html` after cloning. It includes both psanim films, an interactive failure lab and a revised milestone proposal based on [review #1](https://github.com/PSCatLabs/Agora/pull/1). The [20 build briefs](briefs/) supplement the original INIT files. Examples describe proposed interfaces. The original roadmap below records the earlier sequence.
+
 **Review first** — See [CLAUDE.md](CLAUDE.md) for the independent architecture review. The [offline handbook](Agora-Handbook.html) captures the original proposal.
 
 **Origins** — [PSCat PR #1812](https://github.com/PSCatLabs/pscat/pull/1812) and [PR #1818](https://github.com/PSCatLabs/pscat/pull/1818) document the first working sketches and explainer films. [Background and viewing guide](BACKGROUND.md) traces the changes through Opus’s review and Agora.
